@@ -67,7 +67,7 @@ Every project featured in the portfolio represents a verified commercial system 
 
 | System | Classification | Tech Stack | Live Deployment |
 | :--- | :--- | :--- | :--- |
-| **Nubifurn Storefront** | Custom E-Commerce Showroom | Next.js 15, React 19, FastAPI, PostgreSQL, Railway, Vercel | [nubifurn-frontend.vercel.app](https://nubifurn-frontend.vercel.app/) |
+| **Nubifurn Storefront** | Custom E-Commerce Showroom | Next.js 15, React 19, FastAPI, PostgreSQL, Railway, Vercel | [nubifurn.co.za](https://nubifurn.co.za/) |
 | **Nubifurn Operations Engine** | Internal Logistics & Order Portal | FastAPI (Python), PostgreSQL, Next.js 15, Railway Cloud | [nubifurn.vercel.app](https://nubifurn.vercel.app/) |
 | **AuraWorks Platform** | Studio Flagship & Systems Portal | Next.js 15, TypeScript, Tailwind CSS v4, Railway | [auraworks.co.za](https://www.auraworks.co.za/) |
 | **FLP Church Platform** | Community & Media Streaming | Next.js 15, TypeScript, Tailwind CSS, Vercel | [flp-woad.vercel.app](https://flp-woad.vercel.app/) |

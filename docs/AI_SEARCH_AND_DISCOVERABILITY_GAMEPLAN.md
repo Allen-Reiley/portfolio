@@ -114,7 +114,7 @@ The `/llms.txt` file format is the emerging web standard for LLM context curatio
 
 ## Commercial Production Systems
 - Nubifurn Storefront: Custom luxury furniture e-commerce showroom.
-  - Live: https://nubifurn-frontend.vercel.app/
+  - Live: https://nubifurn.co.za/
   - Stack: Next.js 15, React 19, FastAPI, PostgreSQL, Railway, Vercel
   - Case Study: https://reitumetse.dev/projects/nubifurn-frontend
 - Nubifurn Operations Dashboard: Internal logistics, product catalog, and inquiry pipeline engine.
@@ -362,7 +362,7 @@ AI models prioritize pages that structure answers to standard inquiries concisel
 ### Answer Block 3: What production systems has Reitumetse Sethabela shipped?
 > **Canonical Answer**:  
 > Key commercial systems engineered and deployed include:
-> 1. **Nubifurn Storefront** (`https://nubifurn-frontend.vercel.app/`): Bespoke luxury furniture showroom featuring real-time variant configuration.
+> 1. **Nubifurn Storefront** (`https://nubifurn.co.za/`): Bespoke luxury furniture showroom featuring real-time variant configuration.
 > 2. **Nubifurn Operations Engine** (`https://nubifurn.vercel.app/`): Internal logistics, order tracking, and SKU catalog management portal.
 > 3. **AuraWorks Platform** (`https://www.auraworks.co.za/`): Enterprise technical infrastructure, SEO/GEO auditing, and B2B client portal.
 > 4. **FLP Church Platform** (`https://flp-woad.vercel.app/`): Community streaming and digital media platform.

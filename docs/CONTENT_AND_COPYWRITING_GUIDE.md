@@ -51,7 +51,7 @@
 
 | Project | Category | Live URL | Status | Core Value |
 | :--- | :--- | :--- | :--- | :--- |
-| **Nubifurn Storefront** | E-Commerce | `https://nubifurn-frontend.vercel.app/` | `Live in Production` | High-converting catalog, luxury furniture showroom, responsive layout. |
+| **Nubifurn Storefront** | E-Commerce | `https://nubifurn.co.za/` | `Live in Production` | High-converting catalog, luxury furniture showroom, responsive layout. |
 | **Nubifurn Dashboard** | Admin & Ops | `https://nubifurn.vercel.app/` | `Live in Production` | Catalog control, order tracking, customer records, inventory visibility. |
 | **AuraWorks Platform** | B2B Intelligence | `https://www.auraworks.co.za/` | `Live in Production` | Proprietary systems platform, SEO/GEO auditing, technical infrastructure. |
 | **FLP Church** | Community Platform | `https://flp-woad.vercel.app/` | `In Active Development` | Community engagement, event scheduling, dynamic media delivery. |

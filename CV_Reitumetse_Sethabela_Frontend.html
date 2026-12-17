@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Reitumetse Sethabela — CV | Frontend Engineer · UI/UX & Web Performance</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+  @page {
+    size: A4;
+    margin: 10.5mm 13.5mm 10.5mm 13.5mm;
+    @bottom-left {
+      content: "Reitumetse Sethabela (Allen Reiley) · Frontend Engineer · UI/UX & Web Performance";
+      font-family: 'Plus Jakarta Sans', 'Fira Sans', sans-serif;
+      font-size: 7.2pt;
+      color: #94A3B8;
+    }
+    @bottom-right {
+      content: "Page " counter(page) " of " counter(pages);
+      font-family: 'Plus Jakarta Sans', 'Fira Sans', sans-serif;
+      font-size: 7.2pt;
+      font-weight: 600;
+      color: #64748B;
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #1E293B;
+    background-color: #FFFFFF;
+    font-size: 8.5pt;
+    line-height: 1.38;
+  }
+
+  a {
+    color: #4F46E5;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  /* Header */
+  .header {
+    border-bottom: 2px solid #4F46E5;
+    padding-bottom: 8px;
+    margin-bottom: 9px;
+  }
+
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .candidate-name {
+    font-size: 19pt;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    color: #0F172A;
+    line-height: 1.1;
+  }
+
+  .candidate-title {
+    font-size: 9.8pt;
+    font-weight: 600;
+    color: #4F46E5;
+    margin-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .candidate-subtitle {
+    font-size: 8pt;
+    color: #64748B;
+    margin-top: 1px;
+    font-family: 'JetBrains Mono', 'Fira Mono', monospace;
+  }
+
+  .contact-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 14px;
+    margin-top: 6px;
+    font-size: 8pt;
+    color: #475569;
+  }
+
+  .contact-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    white-space: nowrap;
+  }
+
+  .contact-item strong {
+    color: #0F172A;
+  }
+
+  /* Section Styling */
+  .section {
+    margin-bottom: 9px;
+  }
+
+  .section-title {
+    font-size: 9.3pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    color: #0F172A;
+    border-bottom: 1px solid #E2E8F0;
+    padding-bottom: 2px;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    break-after: avoid;
+  }
+
+  .section-title::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #E2E8F0;
+    margin-left: 8px;
+  }
+
+  .summary-text {
+    font-size: 8.3pt;
+    color: #334155;
+    line-height: 1.42;
+    text-align: justify;
+  }
+
+  .summary-text strong {
+    color: #0F172A;
+  }
+
+  /* Competencies Grid */
+  .competency-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 10px;
+  }
+
+  .competency-item {
+    font-size: 8pt;
+    line-height: 1.32;
+    background: #F8FAFC;
+    border-left: 2.5px solid #4F46E5;
+    padding: 3.5px 7px;
+    border-radius: 0 4px 4px 0;
+  }
+
+  .competency-item strong {
+    color: #0F172A;
+    font-weight: 600;
+  }
+
+  /* Methodology Box */
+  .methodology-box {
+    background: #EEF2FF;
+    border: 1px solid #C7D2FE;
+    border-left: 3px solid #4F46E5;
+    padding: 5px 8px;
+    border-radius: 0 5px 5px 0;
+    margin-bottom: 5px;
+    break-inside: avoid;
+  }
+
+  .methodology-header {
+    font-size: 8.2pt;
+    font-weight: 700;
+    color: #4338CA;
+    margin-bottom: 3px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+  }
+
+  .methodology-list {
+    list-style: none;
+    padding: 0;
+  }
+
+  .methodology-list li {
+    font-size: 7.8pt;
+    color: #312E81;
+    margin-bottom: 2px;
+    line-height: 1.32;
+    position: relative;
+    padding-left: 12px;
+  }
+
+  .methodology-list li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: #4F46E5;
+    font-weight: bold;
+  }
+
+  .methodology-list li strong {
+    color: #1E1B4B;
+  }
+
+  /* Experience & Roles */
+  .role-entry {
+    margin-bottom: 7px;
+    break-inside: avoid;
+  }
+
+  .role-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 1.5px;
+  }
+
+  .role-title {
+    font-size: 8.8pt;
+    font-weight: 700;
+    color: #0F172A;
+  }
+
+  .role-company {
+    font-weight: 600;
+    color: #4F46E5;
+  }
+
+  .role-meta {
+    font-size: 7.6pt;
+    font-family: 'JetBrains Mono', 'Fira Mono', monospace;
+    color: #64748B;
+  }
+
+  .role-description {
+    font-size: 8pt;
+    color: #475569;
+    margin-bottom: 2px;
+    font-style: italic;
+  }
+
+  ul.bullet-list {
+    margin-left: 13px;
+    margin-top: 1px;
+    list-style-type: square;
+  }
+
+  ul.bullet-list li {
+    font-size: 8pt;
+    color: #334155;
+    margin-bottom: 1.5px;
+    line-height: 1.33;
+  }
+
+  ul.bullet-list li strong {
+    color: #0F172A;
+  }
+
+  /* Project Cards */
+  .project-entry {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 4px;
+    padding: 5px 8px;
+    margin-bottom: 5px;
+    break-inside: avoid;
+  }
+
+  .project-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2px;
+  }
+
+  .project-name {
+    font-size: 8.4pt;
+    font-weight: 700;
+    color: #0F172A;
+  }
+
+  .project-stack {
+    font-size: 7.2pt;
+    font-family: 'JetBrains Mono', 'Fira Mono', monospace;
+    background: #E2E8F0;
+    color: #334155;
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-weight: 500;
+  }
+
+  .project-desc {
+    font-size: 7.8pt;
+    color: #334155;
+    line-height: 1.32;
+  }
+
+  .project-desc strong {
+    color: #0F172A;
+  }
+
+  /* Education & Grid */
+  .edu-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px 10px;
+    break-inside: avoid;
+  }
+
+  .edu-box {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-left: 2.5px solid #64748B;
+    padding: 4px 7px;
+    border-radius: 0 4px 4px 0;
+    font-size: 7.8pt;
+    line-height: 1.32;
+  }
+
+  .edu-box strong {
+    color: #0F172A;
+  }
+
+  /* Highlight Box */
+  .highlight-box {
+    background: #EEF2FF;
+    border: 1px solid #C7D2FE;
+    border-left: 3px solid #4F46E5;
+    padding: 5px 8px;
+    border-radius: 0 4px 4px 0;
+    font-size: 7.8pt;
+    line-height: 1.33;
+    color: #312E81;
+    break-inside: avoid;
+  }
+
+  .highlight-box strong {
+    color: #4338CA;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="header-top">
+      <div>
+        <div class="candidate-name">REITUMETSE SETHABELA</div>
+        <div class="candidate-title">Frontend Engineer · UI/UX Architecture, Web Performance & Modern React</div>
+        <div class="candidate-subtitle">Also publishing professionally as Allen Reiley · Founder, AuraWorks (Pty) Ltd</div>
+      </div>
+    </div>
+
+    <div class="contact-bar">
+      <div class="contact-item">📍 <strong>Brakpan, Gauteng, South Africa</strong> (Hybrid / Remote Ready)</div>
+      <div class="contact-item">📞 <strong>+27 79 537 9835</strong></div>
+      <div class="contact-item">✉️ <a href="mailto:rsethabela@auraworks.co.za">rsethabela@auraworks.co.za</a></div>
+      <div class="contact-item">✉️ <a href="mailto:allenreiley7@gmail.com">allenreiley7@gmail.com</a></div>
+      <div class="contact-item">🌐 <a href="https://reitumetse.dev">reitumetse.dev</a></div>
+      <div class="contact-item">🐙 <a href="https://github.com/Allen-Reiley">github.com/Allen-Reiley</a></div>
+    </div>
+  </div>
+
+  <!-- Summary -->
+  <div class="section">
+    <div class="section-title">Professional Summary</div>
+    <p class="summary-text">
+      Commercial, product-minded Frontend Engineer specializing in <strong>Next.js 15 (App Router), React 19, TypeScript, and Tailwind CSS v4</strong>. Passionate about engineering fluid, high-converting digital interfaces with sub-second page loads, interactive 3D WebGL visualizations, and robust client-side state architectures. Track record includes architecting luxury e-commerce showroom experiences featuring real-time product customizers with <strong>430+ dynamic SKU combinations</strong> and sub-second Largest Contentful Paint (LCP) on mobile networks. Works <strong>AI-first</strong>: directing autonomous coding agents for rapid UI prototyping, layout scaffolding, and component testing while enforcing strict type safety, accessibility (WCAG AA), responsive design, and pixel-perfect design systems. Grounded by frontline commercial experience in high-ticket consumer environments (EBK Auto Dealers, US acquisitions at Fusion Growth Partners), technical foundation in Electrical Engineering (N3/N4), and entrepreneurial leadership (Founder of AuraWorks). Driven by user-centric craftsmanship: building interfaces that feel instant, delightful, and commercially impactful.
+    </p>
+  </div>
+
+  <!-- Technical Competencies -->
+  <div class="section">
+    <div class="section-title">Core Technical Competencies</div>
+    <div class="competency-grid">
+      <div class="competency-item">
+        <strong>Modern React & Frameworks:</strong> React 19 (Hooks, Suspense, Concurrent Mode), Next.js 15 (App Router, Server Actions, Partial Prerendering), TypeScript 5 (Strict Mode).
+      </div>
+      <div class="competency-item">
+        <strong>Styling, Design Systems & Motion:</strong> Tailwind CSS v4, Motion (Animations & Layout Springs), Cobe WebGL (3D Canvas), CSS Grid/Flexbox, Mobile-First Responsive Design.
+      </div>
+      <div class="competency-item">
+        <strong>Component Systems & Architecture:</strong> Shadcn UI, Base UI (@base-ui/react), Radix UI primitives, Lucide Icons, Compound Components, Design Tokens, Micro-interactions.
+      </div>
+      <div class="competency-item">
+        <strong>Web Performance & Core Web Vitals:</strong> LCP/INP/CLS Optimization, AVIF/WebP image pipelines with LQIP placeholders, Route Prefetching, Code Splitting, Font Optimization.
+      </div>
+      <div class="competency-item">
+        <strong>Client State & Interactive Logic:</strong> Optimistic UI Updates, URL Query State Sync, Client-Side Reducers, Complex Form State Management, Zod Validation, REST/JSON APIs.
+      </div>
+      <div class="competency-item">
+        <strong>Frontend Quality & Accessibility:</strong> WCAG 2.1 AA Compliance, Semantic HTML5, Chrome DevTools Performance Profiling, Lighthouse CI Auditing, ESLint 9, Prettier.
+      </div>
+    </div>
+  </div>
+
+  <!-- AI-First Methodology Box -->
+  <div class="section">
+    <div class="section-title">Frontend Architecture & UI Performance Guardrails</div>
+    <div class="methodology-box">
+      <div class="methodology-header">Codified 5-Phase AI Frontend Pipeline (Human UX Architecture + Agent Velocity)</div>
+      <ul class="methodology-list">
+        <li><strong>Phase 1 — Design Tokens & Component Contracts First:</strong> Shared TypeScript interfaces, design tokens, color variables, and accessible headless primitives are established before coding.</li>
+        <li><strong>Phase 2 — Agent-Directed UI Scaffolding:</strong> Autonomous coding agents scaffold responsive component layouts, micro-interactions, and forms against strict Tailwind v4 guidelines.</li>
+        <li><strong>Phase 3 — Real-Time State & Interaction Profiling:</strong> State transitions and dynamic calculations are verified with React 19 concurrent features and Chrome DevTools flame graphs.</li>
+        <li><strong>Phase 4 — Core Web Vitals & Accessibility Auditing:</strong> Automated CI checks verify zero layout shifts (CLS = 0), responsive AVIF pipelines, and WCAG AA contrast compliance.</li>
+        <li><strong>Phase 5 — Systemic Design Consistency:</strong> UI inconsistencies and edge regressions are converted into reusable component props or lint rules—ensuring flawless cross-page coherence.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Professional Experience -->
+  <div class="section">
+    <div class="section-title">Professional Experience</div>
+
+    <!-- Nubifurn -->
+    <div class="role-entry">
+      <div class="role-header">
+        <span class="role-title">Lead Frontend & UI Engineer (Contract) <span class="role-company">· Nubifurn South Africa</span></span>
+        <span class="role-meta">Johannesburg, South Africa | 2026 – Present</span>
+      </div>
+      <div class="role-description">Bespoke luxury furniture manufacturer specializing in high-ticket handcrafted pieces.</div>
+      <ul class="bullet-list">
+        <li><strong>Interactive Luxury E-Commerce Storefront:</strong> Architected the customer digital showroom (<a href="https://nubifurn.co.za/">nubifurn.co.za</a>) using Next.js 15, React 19, TypeScript, and Tailwind CSS, delivering a rich editorial brand experience.</li>
+        <li><strong>Real-Time Dynamic SKU Customizer:</strong> Built a client-side product configurator dynamically evaluating over <strong>430 SKU variations</strong> per model across dimensions, fabrics, and finishes with instantaneous price calculations and zero layout shift.</li>
+        <li><strong>Sub-Second Mobile Performance:</strong> Implemented responsive AVIF/WebP image pipelines with progressive blur-up placeholders, achieving sub-second Largest Contentful Paint (LCP) across South African mobile networks.</li>
+        <li><strong>Optimistic Filtering & Navigation:</strong> Engineered client-side category filtering and URL-synced search states, delivering instant, zero-delay feedback for showroom visitors.</li>
+        <li><strong>Operational Admin Portal UI:</strong> Designed and developed the internal operations command center (<a href="https://nubifurn.vercel.app/">nubifurn.vercel.app</a>), providing dense data tables, live status toggles, and quote workflow management for workshop staff.</li>
+      </ul>
+    </div>
+
+    <!-- AuraWorks -->
+    <div class="role-entry">
+      <div class="role-header">
+        <span class="role-title">Founder & Systems Architect <span class="role-company">· AuraWorks (Pty) Ltd</span></span>
+        <span class="role-meta">Johannesburg, SA | Dec 2025 – Present</span>
+      </div>
+      <div class="role-description">Bespoke software systems studio engineering custom digital platforms, internal tools, and automated pipelines.</div>
+      <ul class="bullet-list">
+        <li>Designed and developed bespoke web applications and high-conversion client landing portals using Next.js 15 and Tailwind CSS.</li>
+        <li>Engineered reusable UI component systems and design tokens, cutting cross-project feature turnaround time by 60%.</li>
+        <li>Configured Sentry performance monitoring and frontend error tracking, diagnosing and resolving client-side rendering edge cases.</li>
+        <li>Enforced 100% responsive, mobile-first design standards across all shipped client interfaces.</li>
+      </ul>
+    </div>
+
+    <!-- Fusion Growth Partners -->
+    <div class="role-entry">
+      <div class="role-header">
+        <span class="role-title">Acquisitions Associate (Contract / Remote) <span class="role-company">· Fusion Growth Partners</span></span>
+        <span class="role-meta">Stuart, FL, USA (Remote) | Jul 2026 – Present</span>
+      </div>
+      <div class="role-description">Outbound prospecting, commercial qualification, and pipeline management across US territories.</div>
+      <ul class="bullet-list">
+        <li>Executed high-volume cold outreach and email prospecting to qualify high-value business accounts during US business hours.</li>
+        <li>Maintained rigorous CRM pipeline hygiene, deal-stage progressions, and scheduled decision-maker discovery appointments.</li>
+      </ul>
+    </div>
+
+    <!-- EBK Auto Dealers -->
+    <div class="role-entry">
+      <div class="role-header">
+        <span class="role-title">Sales Executive <span class="role-company">· EBK Auto Dealers</span></span>
+        <span class="role-meta">Johannesburg, Gauteng | May 2026 – Jul 2026</span>
+      </div>
+      <div class="role-description">High-ticket automotive dealership sales, vehicle trade-in evaluations, and transaction closing.</div>
+      <ul class="bullet-list">
+        <li>Managed consultative sales consultations, vehicle financing evaluations, and objection handling for high-value physical vehicle assets.</li>
+        <li><strong>Engineering Impact:</strong> Direct exposure to buyer decision psychology informed my frontend craft: designing transparent confirmation states, clear pricing breakdowns, and frictionless checkout flows to maximize conversion confidence.</li>
+      </ul>
+    </div>
+
+    <!-- Smollan -->
+    <div class="role-entry">
+      <div class="role-header">
+        <span class="role-title">Sales Consultant & Retail Marketing <span class="role-company">· Smollan &amp; Adcreative AI</span></span>
+        <span class="role-meta">Gauteng, SA | Jan 2020 – Dec 2025</span>
+      </div>
+      <div class="role-description">Retail buyer engagement, floor stock inventory management, and direct commercial sales.</div>
+      <ul class="bullet-list">
+        <li>Engaged retail buyers, managed floor inventory inquiries, coordinated stock with logistics teams, and closed direct retail sales.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Featured Production Systems -->
+  <div class="section">
+    <div class="section-title">Featured Production Systems</div>
+
+    <div class="project-entry">
+      <div class="project-top">
+        <span class="project-name">1. Nubifurn Luxury E-Commerce Storefront (2026)</span>
+        <span class="project-stack">Next.js 15 · React 19 · TypeScript · Tailwind CSS · Vercel Edge</span>
+      </div>
+      <p class="project-desc">
+        Digital showroom featuring real-time product customizer updating live pricing across 400+ SKU options, optimistic category filtering, sub-second LCP, and zero layout shift. <a href="https://nubifurn.co.za/">Live System ↗</a>
+      </p>
+    </div>
+
+    <div class="project-entry">
+      <div class="project-top">
+        <span class="project-name">2. Personal Developer Platform & 3D Interactive Telemetry (`reitumetse.dev`)</span>
+        <span class="project-stack">Next.js 15 · React 19 · TypeScript · Tailwind CSS v4 · Cobe WebGL · Motion</span>
+      </div>
+      <p class="project-desc">
+        Interactive personal portfolio featuring a high-performance 3D WebGL globe (Cobe), physics-based Motion animations, dynamic theme toggling, and structured JSON-LD SEO schemas. <a href="https://reitumetse.dev/">reitumetse.dev ↗</a>
+      </p>
+    </div>
+
+    <div class="project-entry">
+      <div class="project-top">
+        <span class="project-name">3. Nubifurn Operations Admin Command Center (2026)</span>
+        <span class="project-stack">Next.js 15 · TypeScript · Base UI · Tailwind CSS · Railway</span>
+      </div>
+      <p class="project-desc">
+        Dense internal operations dashboard providing real-time inventory management, multi-tier pricing matrices, and responsive quotation workflows for workshop administration. <a href="https://nubifurn.vercel.app/">Live System ↗</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- Education, Certifications & Authorship -->
+  <div class="section">
+    <div class="section-title">Education, Credentials & Authorship</div>
+    <div class="edu-grid">
+      <div class="edu-box">
+        <strong>Electrical Engineering Studies (N3 & N4 Certificates)</strong><br>
+        Ekurhuleni Computer Campus | 2025<br>
+        Focus on analytical systems, circuit analysis, and quantitative technical problem-solving.
+      </div>
+      <div class="edu-box">
+        <strong>Credentials, Licences & Languages</strong><br>
+        Code 14 Driver's License · Basics of Digital Marketing Certificate<br>
+        <strong>Languages:</strong> English (Fluent / Native Professional), Sesotho, Afrikaans, isiZulu.
+      </div>
+    </div>
+    <div class="edu-box" style="margin-top: 4px; border-left-color: #4F46E5;">
+      <strong>Author, "The Ecommerce Startup That Sells: Proven Strategies for Online Sales Success" (2023)</strong><br>
+      75-page systems operating manual written at 19. Codified governance of <strong>Policy → Process → System → SOP</strong> with logic gates (<em>"If Action A ≠ Output 1, execute Action B"</em>). Available free at <a href="https://reitumetse.dev/book">reitumetse.dev/book</a>.
+    </div>
+  </div>
+
+  <!-- Frontend Philosophy & Craftsmanship -->
+  <div class="section" style="margin-bottom: 0;">
+    <div class="section-title">Frontend Philosophy & User-Centric Craftsmanship</div>
+    <div class="highlight-box">
+      <strong>User Interface as an Engine of Conversion:</strong> Believes UI is not just how software looks, but how fast it responds, how effortlessly it guides the user, and how resiliently it handles edge cases and poor network conditions. Combines commercial sales intuition with modern web standards (React 19, Next.js 15, TypeScript) to craft web experiences that drive measurable conversions. Available for on-site (Gauteng), hybrid, or remote frontend engineering roles.
+    </div>
+  </div>
+
+</body>
+</html>

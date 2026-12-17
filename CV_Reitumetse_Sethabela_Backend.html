@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Reitumetse Sethabela — CV | Backend & Systems Engineer</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+  @page {
+    size: A4;
+    margin: 10.5mm 13.5mm 10.5mm 13.5mm;
+    @bottom-left {
+      content: "Reitumetse Sethabela (Allen Reiley) · Backend & Systems Engineer";
+      font-family: 'Plus Jakarta Sans', 'Fira Sans', sans-serif;
+      font-size: 7.2pt;
+      color: #94A3B8;
+    }
+    @bottom-right {
+      content: "Page " counter(page) " of " counter(pages);
+      font-family: 'Plus Jakarta Sans', 'Fira Sans', sans-serif;
+      font-size: 7.2pt;
+      font-weight: 600;
+      color: #64748B;
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #1E293B;
+    background-color: #FFFFFF;
+    font-size: 8.5pt;
+    line-height: 1.38;
+  }
+
+  a {
+    color: #0284C7;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  /* Header */
+  .header {
+    border-bottom: 2px solid #0369A1;
+    padding-bottom: 8px;
+    margin-bottom: 9px;
+  }
+
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .candidate-name {
+    font-size: 19pt;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    color: #0F172A;
+    line-height: 1.1;
+  }
+
+  .candidate-title {
+    font-size: 9.8pt;
+    font-weight: 600;
+    color: #0369A1;
+    margin-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .candidate-subtitle {
+    font-size: 8pt;
+    color: #64748B;
+    margin-top: 1px;
+    font-family: 'JetBrains Mono', 'Fira Mono', monospace;
+  }
+
+  .contact-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 14px;
+    margin-top: 6px;
+    font-size: 8pt;
+    color: #475569;
+  }
+
+  .contact-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    white-space: nowrap;
+  }
+
+  .contact-item strong {
+    color: #0F172A;
+  }
+
+  /* Section Styling */
+  .section {
+    margin-bottom: 9px;
+  }
+
+  .section-title {
+    font-size: 9.3pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    color: #0F172A;
+    border-bottom: 1px solid #E2E8F0;
+    padding-bottom: 2px;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    break-after: avoid;
+  }
+
+  .section-title::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #E2E8F0;
+    margin-left: 8px;
+  }
+
+  .summary-text {
+    font-size: 8.3pt;
+    color: #334155;
+    line-height: 1.42;
+    text-align: justify;
+  }
+
+  .summary-text strong {
+    color: #0F172A;
+  }
+
+  /* Competencies Grid */
+  .competency-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 10px;
+  }
+
+  .competency-item {
+    font-size: 8pt;
+    line-height: 1.32;
+    background: #F8FAFC;
+    border-left: 2.5px solid #0284C7;
+    padding: 3.5px 7px;
+    border-radius: 0 4px 4px 0;
+  }
+
+  .competency-item strong {
+    color: #0F172A;
+    font-weight: 600;
+  }
+
+  /* Methodology Box */
+  .methodology-box {
+    background: #F0F9FF;
+    border: 1px solid #BAE6FD;
+    border-left: 3px solid #0284C7;
+    padding: 5px 8px;
+    border-radius: 0 5px 5px 0;
+    margin-bottom: 5px;
+    break-inside: avoid;
+  }
+
+  .methodology-header {
+    font-size: 8.2pt;
+    font-weight: 700;
+    color: #0369A1;
+    margin-bottom: 3px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+  }
+
+  .methodology-list {
+    list-style: none;
+    padding: 0;
+  }
+
+  .methodology-list li {
+    font-size: 7.8pt;
+    color: #0C4A6E;
+    margin-bottom: 2px;
+    line-height: 1.32;
+    position: relative;
+    padding-left: 12px;
+  }
+
+  .methodology-list li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: #0284C7;
+    font-weight: bold;
+  }
+
+  .methodology-list li strong {
+    color: #082F49;
+  }
+
+  /* Experience & Roles */
+  .role-entry {
+    margin-bottom: 7px;
+    break-inside: avoid;
+  }
+
+  .role-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 1.5px;
+  }
+
+  .role-title {
+    font-size: 8.8pt;
+    font-weight: 700;
+    color: #0F172A;
+  }
+
+  .role-company {
+    font-weight: 600;
+    color: #0369A1;
+  }
+
+  .role-meta {
+    font-size: 7.6pt;
+    font-family: 'JetBrains Mono', 'Fira Mono', monospace;
+    color: #64748B;
+  }
+
+  .role-description {
+    font-size: 8pt;
+    color: #475569;
+    margin-bottom: 2px;
+    font-style: italic;
+  }
+
+  ul.bullet-list {
+    margin-left: 13px;
+    margin-top: 1px;
+    list-style-type: square;
+  }
+
+  ul.bullet-list li {
+    font-size: 8pt;
+    color: #334155;
+    margin-bottom: 1.5px;
+    line-height: 1.33;
+  }
+
+  ul.bullet-list li strong {
+    color: #0F172A;
+  }
+
+  /* Project Cards */
+  .project-entry {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 4px;
+    padding: 5px 8px;
+    margin-bottom: 5px;
+    break-inside: avoid;
+  }
+
+  .project-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2px;
+  }
+
+  .project-name {
+    font-size: 8.4pt;
+    font-weight: 700;
+    color: #0F172A;
+  }
+
+  .project-stack {
+    font-size: 7.2pt;
+    font-family: 'JetBrains Mono', 'Fira Mono', monospace;
+    background: #E2E8F0;
+    color: #334155;
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-weight: 500;
+  }
+
+  .project-desc {
+    font-size: 7.8pt;
+    color: #334155;
+    line-height: 1.32;
+  }
+
+  .project-desc strong {
+    color: #0F172A;
+  }
+
+  /* Education & Grid */
+  .edu-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px 10px;
+    break-inside: avoid;
+  }
+
+  .edu-box {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-left: 2.5px solid #64748B;
+    padding: 4px 7px;
+    border-radius: 0 4px 4px 0;
+    font-size: 7.8pt;
+    line-height: 1.32;
+  }
+
+  .edu-box strong {
+    color: #0F172A;
+  }
+
+  /* Highlight Box */
+  .highlight-box {
+    background: #F0F9FF;
+    border: 1px solid #BAE6FD;
+    border-left: 3px solid #0284C7;
+    padding: 5px 8px;
+    border-radius: 0 4px 4px 0;
+    font-size: 7.8pt;
+    line-height: 1.33;
+    color: #0C4A6E;
+    break-inside: avoid;
+  }
+
+  .highlight-box strong {
+    color: #0369A1;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="header-top">
+      <div>
+        <div class="candidate-name">REITUMETSE SETHABELA</div>
+        <div class="candidate-title">Backend & Systems Engineer · Distributed APIs, Data Integrity & DevOps</div>
+        <div class="candidate-subtitle">Also publishing professionally as Allen Reiley · Founder, AuraWorks (Pty) Ltd</div>
+      </div>
+    </div>
+
+    <div class="contact-bar">
+      <div class="contact-item">📍 <strong>Brakpan, Gauteng, South Africa</strong> (Hybrid / Remote Ready)</div>
+      <div class="contact-item">📞 <strong>+27 79 537 9835</strong></div>
+      <div class="contact-item">✉️ <a href="mailto:rsethabela@auraworks.co.za">rsethabela@auraworks.co.za</a></div>
+      <div class="contact-item">✉️ <a href="mailto:allenreiley7@gmail.com">allenreiley7@gmail.com</a></div>
+      <div class="contact-item">🌐 <a href="https://reitumetse.dev">reitumetse.dev</a></div>
+      <div class="contact-item">🐙 <a href="https://github.com/Allen-Reiley">github.com/Allen-Reiley</a></div>
+    </div>
+  </div>
+
+  <!-- Summary -->
+  <div class="section">
+    <div class="section-title">Professional Summary</div>
+    <p class="summary-text">
+      Commercial, systems-focused Backend Engineer specializing in high-throughput APIs, transactional data integrity, and automated operational pipelines. Expert in <strong>Python (AsyncIO), FastAPI, and PostgreSQL</strong>, with deep production experience architecting normalized relational databases, safe multi-phase migrations on live tables, Redis caching and queue systems, and containerized Docker microservices. Works <strong>AI-first</strong>: directing autonomous coding agents to implement high-throughput backend services while taking personal architectural ownership over specs, static type verification (Mypy), deterministic test suites (pytest), and production safeguards. Grounded by frontline commercial experience in high-ticket physical asset transactions (EBK Auto Dealers, US acquisitions at Fusion Growth Partners), technical foundation in Electrical Engineering (N3/N4), and entrepreneurial leadership (Founder of AuraWorks). Driven by a defensive engineering philosophy: treating software as a transactional instrument where data accuracy, row-level locking, and zero-loss operations are non-negotiable.
+    </p>
+  </div>
+
+  <!-- Technical Competencies -->
+  <div class="section">
+    <div class="section-title">Core Technical Competencies</div>
+    <div class="competency-grid">
+      <div class="competency-item">
+        <strong>Backend Services & Distributed APIs:</strong> Python 3.12 (Async/Await), FastAPI, Pydantic v2, SQLAlchemy 2.0 (Async ORM), RESTful API Design, Idempotent Endpoints, Webhook Engines.
+      </div>
+      <div class="competency-item">
+        <strong>Databases & Data Integrity:</strong> PostgreSQL (Normalized Schema Architecture, Indexing Strategies, Row-Level Locking, ACID Compliance), Safe Multi-Phase Migrations, Zero-Loss Backfills.
+      </div>
+      <div class="competency-item">
+        <strong>Caching, Queues & State:</strong> Redis (In-Memory Caching, Rate Limiting, Pub/Sub, Background Worker Queues), Distributed Session Management, Fault-Tolerant Retries.
+      </div>
+      <div class="competency-item">
+        <strong>DevOps, Linux & Cloud:</strong> Linux Systems Administration, Docker, Docker Compose, CI/CD (GitHub Actions), Railway Cloud, Cloudflare WAF, Sentry Distributed Tracing, Automated Backups.
+      </div>
+      <div class="competency-item">
+        <strong>AI-First Quality & Guardrails:</strong> Spec-First & Test-First (pytest, TDD), Static Type Checking (Mypy Strict), Automated CI/CD Gates, Codified Agent Rules, Regression Prevention.
+      </div>
+      <div class="competency-item">
+        <strong>Data Pipelines & Security:</strong> JWT/OAuth2 Authentication, RBAC, Data Ingestion & Scraping Pipelines, Logic-Gate Workflows, Standard Operating Procedures (SOPs).
+      </div>
+    </div>
+  </div>
+
+  <!-- AI-First Methodology Box -->
+  <div class="section">
+    <div class="section-title">Backend Architecture & Production Guardrails</div>
+    <div class="methodology-box">
+      <div class="methodology-header">Codified 5-Phase AI Backend Pipeline (Human Architecture + Agent Velocity)</div>
+      <ul class="methodology-list">
+        <li><strong>Phase 1 — Data Contracts & Boundaries First:</strong> Normalized PostgreSQL tables, foreign key constraints, transaction boundaries, and Pydantic v2 data models are locked before writing service code.</li>
+        <li><strong>Phase 2 — Agent-Directed Scaffolding:</strong> Autonomous coding agents generate typed endpoints, ORM layers, and data validation against explicit boundary constraints.</li>
+        <li><strong>Phase 3 — Deterministic Debugging & Profiling:</strong> Query latency and edge anomalies are isolated using deterministic pytest reproduction scripts and execution plan analysis (`EXPLAIN ANALYZE`).</li>
+        <li><strong>Phase 4 — Automated Verification & CI Gates:</strong> Every pull request must pass strict Mypy type-checking, pytest suites with high branch coverage, and migration idempotency checks.</li>
+        <li><strong>Phase 5 — Systemic Error Immunity:</strong> Production anomalies are converted into permanent lint rules, pre-commit hooks, or codified agent instructions—guaranteeing no agent repeats a failure.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Professional Experience -->
+  <div class="section">
+    <div class="section-title">Professional Experience</div>
+
+    <!-- Nubifurn -->
+    <div class="role-entry">
+      <div class="role-header">
+        <span class="role-title">Lead Backend Systems Engineer (Contract) <span class="role-company">· Nubifurn South Africa</span></span>
+        <span class="role-meta">Johannesburg, South Africa | 2026 – Present</span>
+      </div>
+      <div class="role-description">Bespoke luxury furniture manufacturer specializing in high-ticket handcrafted pieces.</div>
+      <ul class="bullet-list">
+        <li><strong>Decoupled Backend Architecture:</strong> Engineered dedicated operational API services (<a href="https://nubifurn.vercel.app/">nubifurn.vercel.app</a>) separated from the public digital storefront (<a href="https://nubifurn.co.za/">nubifurn.co.za</a>), isolating transactional admin workloads from edge-cached client browsing.</li>
+        <li><strong>PostgreSQL Schema & Complex SKU Modeling:</strong> Designed normalized relational schemas handling over <strong>430 dynamic SKU variations</strong> per product model across dimension tiers, fabric grades, and wood finishes without database lock contention.</li>
+        <li><strong>High-Speed FastAPI Microservices:</strong> Built asynchronous Python/FastAPI REST services on Railway delivering sub-25ms query response times for inventory state changes, price calculations, and quotation workflows.</li>
+        <li><strong>Safe Migrations & Zero Data Loss:</strong> Executed multi-phase schema migrations on production data using batched non-blocking transactions, preserving customer quote histories without table locks or data loss.</li>
+        <li><strong>Automated Event Workflows:</strong> Built asynchronous webhook handlers and automated status triggers transitioning quotes to active workshop orders without manual intervention.</li>
+      </ul>
+    </div>
+
+    <!-- AuraWorks -->
+    <div class="role-entry">
+      <div class="role-header">
+        <span class="role-title">Founder & Systems Architect <span class="role-company">· AuraWorks (Pty) Ltd</span></span>
+        <span class="role-meta">Johannesburg, SA | Dec 2025 – Present</span>
+      </div>
+      <div class="role-description">Bespoke software systems studio engineering custom digital platforms, internal tools, and automated pipelines.</div>
+      <ul class="bullet-list">
+        <li>Architected containerized <strong>FastAPI</strong> and <strong>PostgreSQL</strong> backend microservices on Railway Cloud with <strong>Docker</strong>, maintaining sub-30ms p95 API response times.</li>
+        <li>Engineered asynchronous lead-scraping and data-enrichment pipelines with intelligent rate-limiting and automated retry logic feeding sales workflows.</li>
+        <li>Configured comprehensive production monitoring with Sentry error telemetry, automated health-check endpoints, and daily automated database backup snapshots (99.9% uptime).</li>
+        <li>Established strict CI/CD delivery pipelines with automated testing gates, preventing unverified code from hitting staging or production.</li>
+      </ul>
+    </div>
+
+    <!-- Fusion Growth Partners -->
+    <div class="role-entry">
+      <div class="role-header">
+        <span class="role-title">Acquisitions Associate (Contract / Remote) <span class="role-company">· Fusion Growth Partners</span></span>
+        <span class="role-meta">Stuart, FL, USA (Remote) | Jul 2026 – Present</span>
+      </div>
+      <div class="role-description">Outbound prospecting, commercial qualification, and pipeline management across US territories.</div>
+      <ul class="bullet-list">
+        <li>Executed high-volume cold telephone outreach and email prospecting to qualify high-value business accounts during US business hours.</li>
+        <li>Maintained rigorous CRM pipeline hygiene, deal-stage progressions, and scheduled decision-maker discovery appointments.</li>
+      </ul>
+    </div>
+
+    <!-- EBK Auto Dealers -->
+    <div class="role-entry">
+      <div class="role-header">
+        <span class="role-title">Sales Executive <span class="role-company">· EBK Auto Dealers</span></span>
+        <span class="role-meta">Johannesburg, Gauteng | May 2026 – Jul 2026</span>
+      </div>
+      <div class="role-description">High-ticket automotive dealership sales, vehicle trade-in evaluations, and transaction closing.</div>
+      <ul class="bullet-list">
+        <li>Managed consultative sales consultations, vehicle financing evaluations, and objection handling for high-value physical vehicle assets.</li>
+        <li><strong>Engineering Impact:</strong> Direct exposure to high-value capital transactions shaped my core backend philosophy: strict transaction idempotency, immutable audit trails, and deterministic rollback mechanisms to ensure system resilience when funds move.</li>
+      </ul>
+    </div>
+
+    <!-- Smollan -->
+    <div class="role-entry">
+      <div class="role-header">
+        <span class="role-title">Sales Consultant & Retail Marketing <span class="role-company">· Smollan &amp; Adcreative AI</span></span>
+        <span class="role-meta">Gauteng, SA | Jan 2020 – Dec 2025</span>
+      </div>
+      <div class="role-description">Retail buyer engagement, floor stock inventory management, and direct commercial sales.</div>
+      <ul class="bullet-list">
+        <li>Engaged retail buyers, managed floor inventory inquiries, coordinated stock with logistics teams, and closed direct retail sales.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Featured Production Systems -->
+  <div class="section">
+    <div class="section-title">Featured Production Systems</div>
+
+    <div class="project-entry">
+      <div class="project-top">
+        <span class="project-name">1. Nubifurn Operations Engine & Transaction Service (2026)</span>
+        <span class="project-stack">FastAPI · Python Async · PostgreSQL · SQLAlchemy · Docker · Railway</span>
+      </div>
+      <p class="project-desc">
+        Operational single source of truth for bespoke furniture manufacturing. Controls multi-tier SKU pricing matrices, inventory states, and quotation pipelines with sub-25ms query latency and zero-lock migrations. <a href="https://nubifurn.vercel.app/">Live System ↗</a>
+      </p>
+    </div>
+
+    <div class="project-entry">
+      <div class="project-top">
+        <span class="project-name">2. AuraWorks Autonomous Data Pipeline & Backend Engine (2026)</span>
+        <span class="project-stack">FastAPI · PostgreSQL · Redis · Docker · Railway · Sentry</span>
+      </div>
+      <p class="project-desc">
+        Distributed backend engine handling background data scraping, automated enrichment, deduplication, and lead qualification with structured Sentry telemetry and sub-30ms p95 latency.
+      </p>
+    </div>
+
+    <div class="project-entry">
+      <div class="project-top">
+        <span class="project-name">3. Personal Platform API Edge & Systems Telemetry (`reitumetse.dev`)</span>
+        <span class="project-stack">Next.js Server Actions · TypeScript · Edge Runtime · Cloudflare</span>
+      </div>
+      <p class="project-desc">
+        Serverless backend edge handling telemetry logging, dynamic asset delivery, and production documentation of the codified 5-Phase AI Engineering Pipeline. <a href="https://reitumetse.dev/">reitumetse.dev ↗</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- Education, Certifications & Authorship -->
+  <div class="section">
+    <div class="section-title">Education, Credentials & Authorship</div>
+    <div class="edu-grid">
+      <div class="edu-box">
+        <strong>Electrical Engineering Studies (N3 & N4 Certificates)</strong><br>
+        Ekurhuleni Computer Campus | 2025<br>
+        Focus on analytical systems, circuit analysis, and quantitative technical problem-solving.
+      </div>
+      <div class="edu-box">
+        <strong>Credentials, Licences & Languages</strong><br>
+        Code 14 Driver's License · Basics of Digital Marketing Certificate<br>
+        <strong>Languages:</strong> English (Fluent / Native Professional), Sesotho, Afrikaans, isiZulu.
+      </div>
+    </div>
+    <div class="edu-box" style="margin-top: 4px; border-left-color: #0369A1;">
+      <strong>Author, "The Ecommerce Startup That Sells: Proven Strategies for Online Sales Success" (2023)</strong><br>
+      75-page systems operating manual written at 19. Codified governance of <strong>Policy → Process → System → SOP</strong> with logic gates (<em>"If Action A ≠ Output 1, execute Action B"</em>). Available free at <a href="https://reitumetse.dev/book">reitumetse.dev/book</a>.
+    </div>
+  </div>
+
+  <!-- Backend Reliability & Ownership -->
+  <div class="section" style="margin-bottom: 0;">
+    <div class="section-title">Backend Reliability & Production Ownership</div>
+    <div class="highlight-box">
+      <strong>Deep Commitment to Data Correctness & Resilient Architecture:</strong> Experienced in managing live production databases, preventing deadlocks, and eliminating single points of failure. Combines rigorous automated testing (pytest) with AI-assisted development to ship bulletproof backend services with rapid turnaround. Available for on-site (Gauteng), hybrid, or remote backend engineering roles.
+    </div>
+  </div>
+
+</body>
+</html>

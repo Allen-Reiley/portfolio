@@ -716,7 +716,7 @@ Some being:
 
 
 1. [https://nubifurn.vercel.app/](https://nubifurn.vercel.app/)
-2. [https://nubifurn-frontend.vercel.app/](https://nubifurn-frontend.vercel.app/)
+2. [https://nubifurn.co.za/](https://nubifurn.co.za/)
 3. [https://www.auraworks.co.za/](https://www.auraworks.co.za/)
 
 
@@ -790,7 +790,7 @@ I would group them into live projects and in development, rather than giving all
 
 [Modern Furniture Website Design by Tajrin Nahar on Dribbble](https://images.openai.com/static-rsc-4/5cArCPPPqWLku3TwkHplkJKVDbREWn4Y13jaAjCmfSZ20Jz5Rj83NvkuP8xM9QP8XTUKiftN1JHJx9vaXv6DXQn0Dm3fkVe8UGZMtq1H-F0ftKd2kOTF4YdYoVjOgPSTkWyQVc0j4fCyx7_WtFZ6IAbIYVrvMojnigbzuiS9hoQ?purpose=inline)
 
-[Nubifurn — Customer storefront](https://nubifurn-frontend.vercel.app/?utm_source=chatgpt.com)
+[Nubifurn — Customer storefront](https://nubifurn.co.za/?utm_source=chatgpt.com)
 
 Live project
 
@@ -1196,7 +1196,7 @@ Explicitly welcome both software development opportunities and client projects. 
 
 I checked the publicly accessible versions of your five sites. The range is useful: you have an e-commerce storefront, a catalog-management dashboard, a B2B software company website, a church website, and a nonprofit website.&#x20;
 
-[image](https://www.google.com/s2/favicons?domain=https://nubifurn-frontend.vercel.app\&sz=32)
+[image](https://www.google.com/s2/favicons?domain=https://nubifurn.co.za\&sz=32)
 
 Handcrafted South African Designer Couches+4
 

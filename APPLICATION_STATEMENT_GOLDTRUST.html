@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GoldTrust Application Pack — Reitumetse Sethabela</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+  @page {
+    size: A4;
+    margin: 10.5mm 13.5mm 10.5mm 13.5mm;
+    @bottom-left {
+      content: "GoldTrust Application Pack · Backend & Ops Developer (Sandton)";
+      font-family: 'Plus Jakarta Sans', 'Fira Sans', sans-serif;
+      font-size: 7.5pt;
+      color: #94A3B8;
+    }
+    @bottom-right {
+      content: "Page " counter(page) " of " counter(pages);
+      font-family: 'Plus Jakarta Sans', 'Fira Sans', sans-serif;
+      font-size: 7.5pt;
+      font-weight: 600;
+      color: #64748B;
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Fira Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #1E293B;
+    background-color: #FFFFFF;
+    font-size: 8.4pt;
+    line-height: 1.36;
+  }
+
+  a {
+    color: #0D9488;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .letterhead {
+    border-bottom: 2px solid #0F766E;
+    padding-bottom: 8px;
+    margin-bottom: 11px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .applicant-name {
+    font-size: 18pt;
+    font-weight: 800;
+    color: #0F172A;
+    letter-spacing: -0.5px;
+    line-height: 1.1;
+  }
+
+  .applicant-tagline {
+    font-size: 9pt;
+    font-weight: 600;
+    color: #0F766E;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 2px;
+  }
+
+  .applicant-contact {
+    font-size: 7.8pt;
+    color: #475569;
+    line-height: 1.35;
+    text-align: right;
+  }
+
+  .target-badge {
+    display: inline-block;
+    background: #F0FDFA;
+    border: 1px solid #CCFBF1;
+    color: #0F766E;
+    font-size: 7.5pt;
+    font-family: 'JetBrains Mono', 'Fira Mono', monospace;
+    font-weight: 600;
+    padding: 1.5px 7px;
+    border-radius: 4px;
+    margin-top: 3px;
+  }
+
+  .section {
+    margin-bottom: 11px;
+  }
+
+  .section-heading {
+    font-size: 9.8pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: #0F172A;
+    border-bottom: 1.5px solid #E2E8F0;
+    padding-bottom: 3px;
+    margin-bottom: 7px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    break-after: avoid;
+  }
+
+  .section-heading span.num {
+    background: #0F766E;
+    color: #FFFFFF;
+    font-size: 7pt;
+    font-weight: 800;
+    padding: 1.5px 5px;
+    border-radius: 3px;
+  }
+
+  /* Cover Letter text */
+  .cover-body p {
+    margin-bottom: 7px;
+    color: #334155;
+    text-align: justify;
+    line-height: 1.42;
+  }
+
+  .cover-body strong {
+    color: #0F172A;
+  }
+
+  .signature-block {
+    margin-top: 10px;
+    padding-top: 6px;
+    border-top: 1px dashed #CBD5E1;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    break-inside: avoid;
+  }
+
+  .sig-name {
+    font-weight: 700;
+    color: #0F172A;
+    font-size: 9pt;
+  }
+
+  .sig-sub {
+    font-size: 7.8pt;
+    color: #64748B;
+  }
+
+  /* Question Cards */
+  .qa-card {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-left: 3px solid #0F766E;
+    border-radius: 0 5px 5px 0;
+    padding: 5.5px 9px;
+    margin-bottom: 5.5px;
+    break-inside: avoid;
+  }
+
+  .qa-prompt {
+    font-size: 8.5pt;
+    font-weight: 700;
+    color: #0F172A;
+    margin-bottom: 3px;
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+  }
+
+  .qa-prompt span.tag {
+    font-size: 6.8pt;
+    font-family: 'JetBrains Mono', monospace;
+    background: #E2E8F0;
+    color: #475569;
+    padding: 1px 4.5px;
+    border-radius: 3px;
+    text-transform: uppercase;
+  }
+
+  .qa-answer {
+    font-size: 7.8pt;
+    color: #334155;
+    line-height: 1.32;
+  }
+
+  .qa-answer p {
+    margin-bottom: 3px;
+  }
+
+  .qa-answer p:last-child {
+    margin-bottom: 0;
+  }
+
+  .qa-answer strong {
+    color: #0F172A;
+  }
+
+  .qa-answer ul {
+    margin-left: 12px;
+    margin-top: 2px;
+    margin-bottom: 2px;
+  }
+
+  .qa-answer ul li {
+    margin-bottom: 1.5px;
+  }
+
+  .page-break {
+    page-break-before: always;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Letterhead -->
+  <div class="letterhead">
+    <div>
+      <div class="applicant-name">REITUMETSE SETHABELA</div>
+      <div class="applicant-tagline">Backend & Operations Developer · AI-First Systems Engineer</div>
+      <div class="target-badge">APPLICATION FOR: GOLDTRUST (SANDTON, GAUTENG)</div>
+    </div>
+    <div class="applicant-contact">
+      <div>📍 Gauteng, South Africa (Sandton / Hybrid)</div>
+      <div>📞 <strong>+27 79 537 9835</strong></div>
+      <div>✉️ <a href="mailto:rsethabela@auraworks.co.za">rsethabela@auraworks.co.za</a> | <a href="mailto:allenreiley7@gmail.com">allenreiley7@gmail.com</a></div>
+      <div>🌐 <a href="https://reitumetse.dev">reitumetse.dev</a> · 🐙 <a href="https://github.com/Allen-Reiley">Allen-Reiley</a></div>
+    </div>
+  </div>
+
+  <!-- Section 1: Executive Cover Letter -->
+  <div class="section">
+    <div class="section-heading">
+      <span class="num">01</span>
+      <span>Executive Cover Letter · Direct to Founders</span>
+    </div>
+
+    <div class="cover-body">
+      <p>
+        <strong>Dear GoldTrust Founders &amp; Engineering Leadership,</strong>
+      </p>
+
+      <p>
+        I am writing to express my strong enthusiasm for the <strong>Backend &amp; Ops Developer</strong> position at GoldTrust. Having studied your job specification, what excites me most is that you are not seeking a conventional developer who types every repetitive line by hand or passively checks off Jira tickets. You are looking for an <strong>AI-first builder</strong> with mature architectural judgement, a deep respect for PostgreSQL data integrity, and the instinct to solve underlying operational patterns rather than patching surface symptoms.
+      </p>
+
+      <p>
+        This matches my day-to-day engineering practice precisely.
+      </p>
+
+      <p>
+        As the founder of <strong>AuraWorks (Pty) Ltd</strong> and the lead systems engineer behind Nubifurn’s 2026 decoupled e-commerce and internal operations engines, I operate through a codified <strong>5-Phase AI-Assisted Production Pipeline</strong>. In my workflow, autonomous coding agents handle the heavy lifting of typed endpoints and boilerplate, while I exercise uncompromising control over the domain models, relational PostgreSQL schemas, strict Pydantic contracts, and automated CI test gates. When an agent makes a mistake, my immediate reflex is never a one-off patch—it is writing a permanent linter rule, test fixture, or constraint so that no agent makes that mistake again.
+      </p>
+
+      <p>
+        Crucially, my engineering mindset is backed by direct frontline commercial sales in high-ticket physical asset environments: from consultative vehicle sales and trade-in evaluations at <strong>EBK Auto Dealers</strong> in Johannesburg and executing high-volume outbound commercial acquisitions with <strong>Fusion Growth Partners</strong>, to coordinating floor stock inventory at <strong>Smollan</strong>. Having also authored an operational systems manual (<em>The Ecommerce Startup That Sells</em>) at 19 breaking down logic-gated Standard Operating Procedures, and grounded in Electrical Engineering studies (N3/N4), I understand that software is a commercial instrument: every transaction, inventory state, and background sync must be rock-solid, idempotent, and auditable.
+      </p>
+
+      <p>
+        Being based locally in Gauteng, I am readily available for on-site collaboration in Sandton. I am eager to work shoulder-to-shoulder with the founders to build, safeguard, and scale the operational backbone of South Africa's leading gold and jewellery buying enterprise.
+      </p>
+    </div>
+
+    <div class="signature-block">
+      <div>
+        <div class="sig-name">Reitumetse Sethabela (Allen Reiley)</div>
+        <div class="sig-sub">Founder, AuraWorks (Pty) Ltd · Full-Stack &amp; Systems Architect</div>
+      </div>
+      <div style="font-size: 7.8pt; color: #64748B; text-align: right;">
+        Application via Google Form: <a href="https://forms.gle/aKPb2AMkrejZ6kcq8">forms.gle/aKPb2AMkrejZ6kcq8</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <!-- Section 2: Screening Questions -->
+  <div class="section">
+    <div class="section-heading">
+      <span class="num">02</span>
+      <span>Screening Question Responses · Form Submission Reference</span>
+    </div>
+
+    <!-- Question 1 -->
+    <div class="qa-card">
+      <div class="qa-prompt">
+        <span class="tag">Prompt 01</span>
+        <span>How do you work AI-first? What is your workflow, and how do you prevent agents from making mistakes in production?</span>
+      </div>
+      <div class="qa-answer">
+        <p>
+          I do not view AI as an autocomplete assistant or allow unconstrained agents to touch production. I direct agents like a high-velocity engineering squad that requires strict architectural boundaries, explicit data contracts, and unambiguous verification criteria.
+        </p>
+        <p>
+          My workflow follows a disciplined 5-phase pipeline:
+        </p>
+        <ul>
+          <li><strong>Domain Architecture First:</strong> I manually design relational PostgreSQL schemas, foreign keys, row constraints, and FastAPI Pydantic contracts before generating code.</li>
+          <li><strong>Test-Driven Agent Execution:</strong> I direct agents to write automated unit and integration tests (using <code>pytest</code>) against expected boundaries first. The test suite serves as the agent's objective function.</li>
+          <li><strong>Automated CI Verification Gates:</strong> Every pull request must pass strict static type analysis (strict TypeScript / Mypy), linting, and automated test suites before merging.</li>
+          <li><strong>Deterministic Telemetry:</strong> When an anomaly arises, I do not prompt an agent to guess. We write a deterministic reproduction test script, isolate the failure mode, and verify the patch.</li>
+          <li><strong>Systemic Error Immunity:</strong> Every bug is treated as a flaw in the process. We encode the solution into permanent automated checks—a custom pre-commit rule, database constraint, or updated agent instructions—so no agent repeats the error.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="qa-card">
+      <div class="qa-prompt">
+        <span class="tag">Prompt 02</span>
+        <span>What is your experience with PostgreSQL, schema design, and safe migrations on live, busy tables?</span>
+      </div>
+      <div class="qa-answer">
+        <p>
+          In high-value trade, data loss, corruption, or table locks on live databases are fatal. When architecting Nubifurn's 2026 operations engine, I structured normalized PostgreSQL schemas managing over 430 dynamic SKU variations, catalog states, and quote pipelines with sub-25ms latency.
+        </p>
+        <p>
+          My rules for live database reliability:
+        </p>
+        <ul>
+          <li><strong>Safe Multi-Phase Migrations:</strong> Never alter live columns destructively in a single deploy. Add new columns as nullable, backfill historical data in small batched transactions to avoid exclusive table locks, transition application reads/writes, and only drop old columns after verification.</li>
+          <li><strong>Defensive Locking:</strong> Utilizing explicit row-level locking (<code>SELECT ... FOR UPDATE</code>) when handling concurrent inventory or quote status changes to eliminate race conditions.</li>
+          <li><strong>Idempotency by Design:</strong> Enforcing idempotency keys on sensitive transaction and quotation endpoints so duplicate network requests never create phantom records.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="qa-card">
+      <div class="qa-prompt">
+        <span class="tag">Prompt 03</span>
+        <span>Give an example of noticing a request was part of a bigger pattern, and building the thing that solved the pattern.</span>
+      </div>
+      <div class="qa-answer">
+        <p>
+          During the development of Nubifurn in 2026, the initial operational request was simply to add a basic form so administrative staff could update product prices and fabric photos.
+        </p>
+        <p>
+          Recognizing that the business was struggling with spreadsheet chaos across quotation statuses, inventory levels, and complex multi-option pricing, I did not build a superficial form. Instead, I architected a standalone, decoupled <strong>Operations Engine</strong> (<code>nubifurn-dashboard</code>) backed by PostgreSQL on Railway and an asynchronous FastAPI service layer. I designed an immutable variant reducer that models dimensional variations, fabric tiers, and finishes into dynamic SKU matrices.
+        </p>
+        <p>
+          Because the systemic architecture was established up front, subsequent features—such as tracking inquiry pipeline stages from quote to dispatch, real-time inventory adjustments, and automated quote generation—plugged directly into the existing model without touching the customer-facing storefront or requiring schema refactoring.
+        </p>
+      </div>
+    </div>
+
+    <!-- Question 4 -->
+    <div class="qa-card">
+      <div class="qa-prompt">
+        <span class="tag">Prompt 04</span>
+        <span>Why do you want to join GoldTrust, and why in Sandton?</span>
+      </div>
+      <div class="qa-answer">
+        <p>
+          GoldTrust represents the intersection of three things I value: rapid physical operations, an uncompromising AI-first engineering culture, and direct founder collaboration. 
+        </p>
+        <p>
+          Having sold high-value physical assets at EBK Auto Dealers in Johannesburg, executed US acquisitions with Fusion Growth Partners, and managed retail coordination at Smollan, I have immense respect for businesses trading in tangible, high-value assets. Gold and jewellery transactions demand absolute operational discipline—there is zero tolerance for lost records, sluggish tools, or manual bottlenecks.
+        </p>
+        <p>
+          Living locally in Gauteng, I am energized by being on-site in Sandton. I want to sit with the founders, observe operational friction firsthand, and translate real-world business needs into rock-solid, automated backend systems that drive growth.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
