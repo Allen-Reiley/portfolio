@@ -18,7 +18,7 @@
     "gray-matter": "^4.0.3",
     "lucide-react": "^1.62.0",
     "motion": "^14.7.1",
-    "next": "16.4.3",
+    "next": "16.5.3",
     "next-themes": "^0.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",
@@ -34,7 +34,8 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.3",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.175.0"
   },
   "packageManager": "pnpm@10.33.0"
 }
